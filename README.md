@@ -1,6 +1,6 @@
 # SmartHireIQ
 
-![SmartHireIQ Application](smarthireiq.png)
+![SmartHireIQ Application](src/smarthireiq.png)
 
 SmartHireIQ is a Java desktop application designed to help businesses assess candidates after the initial CV screening stage.
 
