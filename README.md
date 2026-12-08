@@ -4,7 +4,7 @@
 
 SmartHireIQ is a Java desktop application designed to help businesses assess candidates after the initial CV screening stage.
 
-The application allows employers to use IQ-style assessments that can be matched to business and role requirements, helping provide an additional structured measure when evaluating suitable candidates.
+
 
 ## Business Purpose
 
@@ -91,13 +91,6 @@ Prepared SQL statements are used for database operations.
 
 Connection details are stored securely using environment variables or another configuration method.
 
-Example:
-
-```java
-String databaseUrl = System.getenv("SMARTHIRE_DB_URL");
-String databaseUser = System.getenv("SMARTHIRE_DB_USER");
-String databasePassword = System.getenv("SMARTHIRE_DB_PASSWORD");
-```
 
 ## Current Engineering Practices
 
